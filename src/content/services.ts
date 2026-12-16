@@ -1,0 +1,100 @@
+export type Service = {
+  slug: string; title: string; shortTitle: string; eyebrow: string; summary: string;
+  intro: string; scope: string[]; audience: string[]; process: { title: string; text: string }[];
+  outcomes: string[]; faq: { q: string; a: string }[]; image: string;
+};
+
+export const services: Service[] = [
+  {
+    slug: "events-exhibitions", title: "Events and exhibitions", shortTitle: "Exhibitions", eyebrow: "Plan with clarity",
+    summary: "Practical coordination for organisations preparing to participate in or deliver a trade exhibition.",
+    intro: "Accord Expo helps translate an exhibition objective into a workable participation plan, connecting commercial intent with the practical steps required before, during and after an event.",
+    scope: ["Participation planning and requirement mapping", "Exhibitor and organiser coordination", "On-site preparation and support planning", "Supplier and timeline coordination, subject to event scope"],
+    audience: ["Exporters and manufacturers", "MSMEs entering new markets", "International organisers", "Industry associations and delegations"],
+    process: [{title:"Define the objective",text:"Clarify the market, audience, product and commercial purpose."},{title:"Validate the opportunity",text:"Review event fit, official information, timelines and participation requirements."},{title:"Build the plan",text:"Coordinate the confirmed services, responsibilities, budget inputs and deadlines."}],
+    outcomes: ["A clearer participation pathway", "Defined responsibilities and next actions", "Coordinated support around the show schedule"],
+    faq: [{q:"Can you book exhibition space for us?",a:"Participation arrangements depend on a confirmed relationship with the relevant organiser. Accord Expo first verifies the event and its role before committing to any booking activity."},{q:"Do you guarantee leads?",a:"No. Exhibitions create opportunities, but lead quality and commercial results depend on event fit, preparation, offer and follow-up."}], image:"/images/real/home-hero.webp",
+  },
+  {
+    slug: "international-trade-promotion", title: "International trade promotion", shortTitle: "Trade promotion", eyebrow: "Enter markets thoughtfully",
+    summary: "Market-facing support that helps businesses present their capabilities to relevant international audiences.",
+    intro: "Trade promotion is the structured work of helping a company become visible and relevant in a target market. Accord Expo supports the exhibition-led part of that journey without promising market entry or sales outcomes.",
+    scope: ["Target-market and audience framing", "Trade-fair participation pathways", "Promotion and outreach planning", "Partner and organiser coordination where verified"],
+    audience: ["Indian exporters", "Export-ready manufacturers", "Trade bodies", "International organisers seeking Indian participation"],
+    process: [{title:"Frame the market",text:"Identify the geography, buyer profile and practical objective."},{title:"Choose the route",text:"Assess whether an exhibition, delegation or promotional programme fits."},{title:"Prepare the presence",text:"Align messaging, materials, meetings and follow-up."}],
+    outcomes: ["More focused international outreach", "A market-appropriate participation brief", "A practical follow-up framework"],
+    faq: [{q:"Is trade promotion the same as exporting?",a:"No. Trade promotion helps create visibility and relationships; exporting also involves commercial, regulatory, logistics and financial decisions."}], image:"/images/real/market-strategy.webp",
+  },
+  {
+    slug: "business-market-research", title: "Business and market research", shortTitle: "Market research", eyebrow: "Decide with context",
+    summary: "Focused research inputs for exhibition selection, audience definition and market conversations.",
+    intro: "Useful exhibition decisions start with a clear question. Accord Expo can support focused desk research and market context for a defined participation brief, with sources and limitations stated.",
+    scope: ["Event and audience comparison", "Market and competitor context", "Buyer-profile framing", "Source-led opportunity briefs"],
+    audience: ["Companies comparing events", "First-time international exhibitors", "Organisers evaluating sectors", "Teams preparing market conversations"],
+    process: [{title:"Set the question",text:"Agree the decision the research must support."},{title:"Gather evidence",text:"Use current authoritative and official sources where possible."},{title:"Turn findings into action",text:"Summarise implications, unknowns and recommended next checks."}],
+    outcomes: ["A more defensible event shortlist", "Clear research limits and assumptions", "Better-prepared conversations"],
+    faq: [{q:"Is this a full market-entry study?",a:"Not by default. The depth is agreed in the scope; specialist regulatory, legal or financial advice should come from qualified advisers."}], image:"/images/real/market-strategy.webp",
+  },
+  {
+    slug: "marketing-promotion", title: "Marketing and promotion", shortTitle: "Marketing", eyebrow: "Make the opportunity legible",
+    summary: "Exhibition-focused messaging and promotional coordination built around a defined business audience.",
+    intro: "Accord Expo helps shape exhibition communications around what the intended audience needs to understand—before the show, on the stand and in follow-up.",
+    scope: ["Participation messaging", "Pre-event outreach planning", "Print and signage coordination", "Post-event follow-up structure"],
+    audience: ["Exhibitors", "Pavilions and delegations", "Organisers", "Industry associations"],
+    process: [{title:"Clarify the proposition",text:"Define who should care and why."},{title:"Plan the touchpoints",text:"Map communications before, during and after the event."},{title:"Coordinate delivery",text:"Align approved content, formats, vendors and deadlines."}],
+    outcomes: ["A consistent participation story", "Clearer calls to action", "A usable communication schedule"],
+    faq: [{q:"Do you guarantee visitor turnout?",a:"No. Promotion can improve reach and clarity, but attendance depends on many factors beyond any single provider."}], image:"/images/real/home-hero.webp",
+  },
+  {
+    slug: "booth-design-construction", title: "Booth design and construction", shortTitle: "Booth design", eyebrow: "Turn space into a working environment",
+    summary: "Briefing and coordination for exhibition stands that balance brand, visitor flow and practical use.",
+    intro: "A strong stand should help the right visitor understand the offer, start a conversation and move comfortably through the space. Design and build availability is confirmed event by event.",
+    scope: ["Stand brief and functional planning", "Design and vendor coordination", "Branding and signage integration", "Build schedule and handover planning"],
+    audience: ["Individual exhibitors", "Country or industry pavilions", "First-time participants", "Brands refreshing their exhibition presence"],
+    process: [{title:"Write the brief",text:"Capture goals, space, products, meetings, storage and brand rules."},{title:"Develop the solution",text:"Review layout, visitor journey, compliance and production requirements."},{title:"Coordinate handover",text:"Track approvals, production, installation and show-ready checks."}],
+    outcomes: ["A more functional visitor journey", "Better alignment between brand and space", "Clearer production responsibilities"],
+    faq: [{q:"Can every design be built at any venue?",a:"No. Venue rules, organiser manuals, local regulations, budgets and lead times determine what is feasible."}], image:"/images/real/booth-design.webp",
+  },
+  {
+    slug: "travel-visa-assistance", title: "Travel and visa assistance", shortTitle: "Travel and visa", eyebrow: "Prepare the journey",
+    summary: "Process guidance and coordination for exhibition travel, with no promise of visa approval.",
+    intro: "International exhibition travel involves deadlines, documents and dependencies. Accord Expo may assist with preparation and coordination where the event scope allows; immigration decisions always remain with the relevant authorities.",
+    scope: ["Travel requirement checklist", "Visa-process guidance", "Itinerary and local movement coordination", "Event-document coordination where available"],
+    audience: ["Exhibitors and delegates", "Business visitors", "Industry groups", "First-time international participants"],
+    process: [{title:"Check requirements",text:"Review destination, traveller profile and official timelines."},{title:"Prepare documents",text:"Coordinate available event documents and traveller responsibilities."},{title:"Confirm the plan",text:"Align travel, arrival and show-day logistics."}],
+    outcomes: ["Fewer missed process steps", "A clearer document checklist", "Better-aligned travel planning"],
+    faq: [{q:"Can Accord Expo guarantee a visa?",a:"No. Only the relevant government authority can decide an application."}], image:"/images/real/market-strategy.webp",
+  },
+  {
+    slug: "logistics", title: "Exhibition logistics", shortTitle: "Logistics", eyebrow: "Move with fewer surprises",
+    summary: "Planning support for exhibits, materials and show-site movement across a defined event timeline.",
+    intro: "Exhibition logistics requires early coordination between the exhibitor, organiser, venue, freight providers and local rules. Accord Expo helps establish the working plan and responsibilities for a confirmed scope.",
+    scope: ["Shipment requirement mapping", "Timeline and responsibility planning", "Venue and handling coordination", "On-site delivery and return planning"],
+    audience: ["Product exhibitors", "Machinery and equipment companies", "Pavilions", "Delegations with shared materials"],
+    process: [{title:"Map the shipment",text:"Identify items, dimensions, timing, destination and restrictions."},{title:"Coordinate the route",text:"Align providers, organiser instructions and venue access."},{title:"Plan the return",text:"Confirm handover, storage, return or disposal responsibilities."}],
+    outcomes: ["A documented logistics pathway", "Earlier visibility of dependencies", "Clear show-site handovers"],
+    faq: [{q:"Does this include customs advice?",a:"Specialist customs and freight advice must come from appropriately qualified providers; the required support is confirmed for each project."}], image:"/images/real/exhibition-logistics.webp",
+  },
+  {
+    slug: "printing-branding-signage", title: "Printing, branding and signage", shortTitle: "Print and signage", eyebrow: "Keep every touchpoint consistent",
+    summary: "Production coordination for event graphics, print materials and wayfinding within an approved brief.",
+    intro: "From a stand fascia to a meeting handout, exhibition materials work best when they are clear, consistent and production-ready. Accord Expo can coordinate relevant formats and suppliers subject to location and scope.",
+    scope: ["Format and quantity planning", "Artwork readiness checks", "Supplier and production coordination", "Delivery and installation scheduling"],
+    audience: ["Exhibitors", "Organisers", "Pavilions", "Conference and networking programmes"],
+    process: [{title:"List the touchpoints",text:"Identify what visitors need to see, take or follow."},{title:"Prepare production",text:"Confirm dimensions, files, proofing and approvals."},{title:"Deliver to schedule",text:"Coordinate production, site access and installation."}],
+    outcomes: ["More consistent event communication", "Fewer last-minute format issues", "Clearer production sign-off"],
+    faq: [{q:"Can you print in every exhibition city?",a:"Supplier availability and scope are checked for the specific location and dates before confirmation."}], image:"/images/real/industry-packaging.webp",
+  },
+  {
+    slug: "on-site-event-management", title: "On-site event management", shortTitle: "On-site support", eyebrow: "Keep the plan moving",
+    summary: "Coordinated show-day support for confirmed operational responsibilities.",
+    intro: "On-site management brings together the people, schedule, venue rules and contingency decisions that keep an exhibition presence working. Responsibilities are documented before deployment.",
+    scope: ["Show-day operating plan", "Front-desk and visitor-flow coordination", "Vendor and venue liaison", "Issue logging and handover"],
+    audience: ["Organisers", "Exhibiting companies", "Pavilions and delegations", "Conference programmes"],
+    process: [{title:"Confirm responsibilities",text:"Define the team, authority, contacts and escalation route."},{title:"Prepare the run sheet",text:"Map access, opening, visitor, meeting and closing tasks."},{title:"Operate and hand over",text:"Track issues, decisions and outstanding actions."}],
+    outcomes: ["Clear on-site ownership", "Faster operational escalation", "A documented handover"],
+    faq: [{q:"Is security included?",a:"Security, insurance and regulated services require specialist providers and written confirmation; they are not assumed."}], image:"/images/real/onsite-operations.webp",
+  },
+];
+
+export const getService = (slug: string) => services.find((service) => service.slug === slug);

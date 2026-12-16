@@ -1,0 +1,53 @@
+@import "tailwindcss" source("../");
+@import "@fontsource-variable/manrope";
+
+@theme {
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --color-ink: #071426;
+  --color-navy: #0b1d36;
+  --color-ocean: #153d68;
+  --color-brand: #f47b20;
+  --color-cream: #f8f7f4;
+  --color-mist: #f3f6f8;
+  --color-line: #e0e6eb;
+  --color-muted: #59697a;
+  --shadow-card: 0 12px 32px rgba(7, 20, 38, 0.09);
+}
+
+@custom-variant tablet (@media (max-width: 1160px));
+@custom-variant phone (@media (max-width: 720px));
+@custom-variant compact (@media (max-width: 360px));
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    @apply text-balance tracking-[-.035em] leading-[1.15] wrap-break-word;
+  }
+  h1 {
+    @apply mb-4 text-[clamp(30px,4vw,52px)] font-extrabold;
+  }
+  h2 {
+    @apply mb-[14px] text-[clamp(24px,2.7vw,36px)] font-[750];
+  }
+  h3 {
+    @apply text-[clamp(16px,1.5vw,20px)] font-[750];
+  }
+  p {
+    @apply mb-3;
+  }
+  :focus-visible {
+    @apply outline-3 outline-brand outline-offset-3;
+  }
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      @apply transition-none! animate-none!;
+    }
+  }
+}
