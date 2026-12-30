@@ -397,7 +397,7 @@ export default function Network() {
 
           <div className="group relative mt-6 aspect-[2/1] overflow-hidden rounded-2xl bg-mist">
             <Image
-              src="/images/real/market-strategy.webp"
+              src="/images/real/market-strategy.png"
               alt="Exhibition stands and visitors on a trade show floor"
               fill
               sizes="(max-width: 767px) 100vw, (max-width: 1208px) 50vw, 552px"

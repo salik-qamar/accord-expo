@@ -4,9 +4,9 @@ import Image, { type ImageProps } from "next/image";
 // Compensate only for the named files, leaving new photos at their native ratio.
 // The inverse height keeps the visible bounds identical at every breakpoint.
 const legacyBanners = new Set([
-  "/images/real/industry-food.webp",
-  "/images/real/industry-textiles.webp",
-  "/images/real/industry-healthcare-photo.webp",
+  "/images/real/industry-food.png",
+  "/images/real/industry-textiles.png",
+  "/images/real/industry-healthcare.png",
   "/images/real/industry-paper.webp",
 ]);
 

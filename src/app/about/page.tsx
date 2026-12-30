@@ -259,7 +259,7 @@ export default function About() {
           className="group relative aspect-video overflow-hidden rounded-2xl"
         >
           <Image
-            src="/images/real/market-strategy.webp"
+            src="/images/real/market-strategy.png"
             alt="International trade exhibition viewed from above"
             fill
             sizes="(max-width: 767px) 100vw, (max-width: 1208px) 50vw, 564px"

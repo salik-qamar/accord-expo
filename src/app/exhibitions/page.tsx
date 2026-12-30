@@ -196,7 +196,7 @@ export default function Exhibitions() {
 
               <div className="relative aspect-[3/2] overflow-hidden rounded-2xl bg-navy phone:aspect-video">
                 <Image
-                  src="/images/real/home-hero.webp"
+                  src="/images/real/home-hero.png"
                   alt="Business visitors and exhibitors at an international trade exhibition"
                   fill
                   priority

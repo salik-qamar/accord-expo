@@ -189,9 +189,9 @@ export default function Exhibitors() {
               "
             >
               <Image
-                src="/images/real/home-hero.webp"
+                src="/images/real/home-hero.png"
                 alt="Exhibitors holding business conversations at an international trade show"
-                fill
+                fill  
                 priority
                 sizes="
                   (max-width: 1023px) 100vw,

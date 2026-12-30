@@ -13,7 +13,7 @@ export const services: Service[] = [
     audience: ["Exporters and manufacturers", "MSMEs entering new markets", "International organisers", "Industry associations and delegations"],
     process: [{title:"Define the objective",text:"Clarify the market, audience, product and commercial purpose."},{title:"Validate the opportunity",text:"Review event fit, official information, timelines and participation requirements."},{title:"Build the plan",text:"Coordinate the confirmed services, responsibilities, budget inputs and deadlines."}],
     outcomes: ["A clearer participation pathway", "Defined responsibilities and next actions", "Coordinated support around the show schedule"],
-    faq: [{q:"Can you book exhibition space for us?",a:"Participation arrangements depend on a confirmed relationship with the relevant organiser. Accord Expo first verifies the event and its role before committing to any booking activity."},{q:"Do you guarantee leads?",a:"No. Exhibitions create opportunities, but lead quality and commercial results depend on event fit, preparation, offer and follow-up."}], image:"/images/real/home-hero.webp",
+    faq: [{q:"Can you book exhibition space for us?",a:"Participation arrangements depend on a confirmed relationship with the relevant organiser. Accord Expo first verifies the event and its role before committing to any booking activity."},{q:"Do you guarantee leads?",a:"No. Exhibitions create opportunities, but lead quality and commercial results depend on event fit, preparation, offer and follow-up."}], image:"/images/real/home-hero.png",
   },
   {
     slug: "international-trade-promotion", title: "International trade promotion", shortTitle: "Trade promotion", eyebrow: "Enter markets thoughtfully",
@@ -23,7 +23,7 @@ export const services: Service[] = [
     audience: ["Indian exporters", "Export-ready manufacturers", "Trade bodies", "International organisers seeking Indian participation"],
     process: [{title:"Frame the market",text:"Identify the geography, buyer profile and practical objective."},{title:"Choose the route",text:"Assess whether an exhibition, delegation or promotional programme fits."},{title:"Prepare the presence",text:"Align messaging, materials, meetings and follow-up."}],
     outcomes: ["More focused international outreach", "A market-appropriate participation brief", "A practical follow-up framework"],
-    faq: [{q:"Is trade promotion the same as exporting?",a:"No. Trade promotion helps create visibility and relationships; exporting also involves commercial, regulatory, logistics and financial decisions."}], image:"/images/real/market-strategy.webp",
+    faq: [{q:"Is trade promotion the same as exporting?",a:"No. Trade promotion helps create visibility and relationships; exporting also involves commercial, regulatory, logistics and financial decisions."}], image:"/images/real/market-strategy.png",
   },
   {
     slug: "business-market-research", title: "Business and market research", shortTitle: "Market research", eyebrow: "Decide with context",
@@ -33,7 +33,7 @@ export const services: Service[] = [
     audience: ["Companies comparing events", "First-time international exhibitors", "Organisers evaluating sectors", "Teams preparing market conversations"],
     process: [{title:"Set the question",text:"Agree the decision the research must support."},{title:"Gather evidence",text:"Use current authoritative and official sources where possible."},{title:"Turn findings into action",text:"Summarise implications, unknowns and recommended next checks."}],
     outcomes: ["A more defensible event shortlist", "Clear research limits and assumptions", "Better-prepared conversations"],
-    faq: [{q:"Is this a full market-entry study?",a:"Not by default. The depth is agreed in the scope; specialist regulatory, legal or financial advice should come from qualified advisers."}], image:"/images/real/market-strategy.webp",
+    faq: [{q:"Is this a full market-entry study?",a:"Not by default. The depth is agreed in the scope; specialist regulatory, legal or financial advice should come from qualified advisers."}], image:"/images/real/onsite-operations-enhanced.png",
   },
   {
     slug: "marketing-promotion", title: "Marketing and promotion", shortTitle: "Marketing", eyebrow: "Make the opportunity legible",
@@ -43,7 +43,7 @@ export const services: Service[] = [
     audience: ["Exhibitors", "Pavilions and delegations", "Organisers", "Industry associations"],
     process: [{title:"Clarify the proposition",text:"Define who should care and why."},{title:"Plan the touchpoints",text:"Map communications before, during and after the event."},{title:"Coordinate delivery",text:"Align approved content, formats, vendors and deadlines."}],
     outcomes: ["A consistent participation story", "Clearer calls to action", "A usable communication schedule"],
-    faq: [{q:"Do you guarantee visitor turnout?",a:"No. Promotion can improve reach and clarity, but attendance depends on many factors beyond any single provider."}], image:"/images/real/home-hero.webp",
+    faq: [{q:"Do you guarantee visitor turnout?",a:"No. Promotion can improve reach and clarity, but attendance depends on many factors beyond any single provider."}], image:"/images/real/market.png",
   },
   {
     slug: "booth-design-construction", title: "Booth design and construction", shortTitle: "Booth design", eyebrow: "Turn space into a working environment",
@@ -63,7 +63,7 @@ export const services: Service[] = [
     audience: ["Exhibitors and delegates", "Business visitors", "Industry groups", "First-time international participants"],
     process: [{title:"Check requirements",text:"Review destination, traveller profile and official timelines."},{title:"Prepare documents",text:"Coordinate available event documents and traveller responsibilities."},{title:"Confirm the plan",text:"Align travel, arrival and show-day logistics."}],
     outcomes: ["Fewer missed process steps", "A clearer document checklist", "Better-aligned travel planning"],
-    faq: [{q:"Can Accord Expo guarantee a visa?",a:"No. Only the relevant government authority can decide an application."}], image:"/images/real/market-strategy.webp",
+    faq: [{q:"Can Accord Expo guarantee a visa?",a:"No. Only the relevant government authority can decide an application."}], image:"/images/real/visa.png",
   },
   {
     slug: "logistics", title: "Exhibition logistics", shortTitle: "Logistics", eyebrow: "Move with fewer surprises",

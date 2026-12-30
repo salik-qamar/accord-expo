@@ -66,7 +66,7 @@ export default function HomePage() {
         <div className="shell mx-auto grid w-[min(1160px,100%_-_48px)] grid-cols-[1fr_1fr] items-center gap-[30px] phone:w-[calc(100%_-_32px)] phone:grid-cols-1 phone:gap-3">
           {/* HERO CONTENT */}
 
-          <div className="hero-copy relative flex flex-col justify-center py-6 phone:py-3 [&_h1]:max-w-[760px] [&_.lede]:max-w-[650px]">
+          <div className="accord-home-copy relative flex flex-col justify-center py-6 phone:py-3 [&_h1]:max-w-[760px] [&_.lede]:max-w-[650px]">
             <p className={ui.eyebrow}>
               International trade promotion & exhibition support
             </p>
@@ -86,7 +86,8 @@ export default function HomePage() {
                   className="pointer-events-none absolute top-full left-0 w-full"
                 >
                   <path
-                    data-route=""
+                    className="accord-home-route"
+                    pathLength="1"
                     d="M3 11 Q135 -4 304 9"
                     stroke="currentColor"
                     strokeWidth="2.5"
@@ -94,6 +95,7 @@ export default function HomePage() {
                   />
 
                   <path
+                    className="accord-home-arrow"
                     d="M301 2 L318 10 L300 15 L305 9 Z"
                     fill="currentColor"
                   />
@@ -133,25 +135,28 @@ export default function HomePage() {
 
           {/* HERO IMAGE */}
 
-          <div className="hero-media group relative aspect-4/3 w-full min-w-0 overflow-hidden rounded-[14px] phone:aspect-16/10 after:absolute after:inset-0 after:bg-[linear-gradient(90deg,rgba(245,241,232,.24),transparent_45%),linear-gradient(0deg,rgba(7,20,38,.28),transparent_45%)]">
-            <Image
-              src="/images/real/home-hero.webp"
-              alt="International trade exhibition where business visitors discuss industrial products"
-              fill
-              priority
-              sizes="(max-width: 720px) calc(100vw - 32px), (max-width: 1208px) calc(50vw - 39px), 565px"
-              className="object-cover object-center transition-transform duration-800 ease-[cubic-bezier(.22,1,.36,1)] motion-safe:group-hover:scale-[1.018]"
-            />
-
-            <span className="absolute top-[14px] right-[14px] z-2 rounded-[4px] bg-[#071426b8] px-[9px] py-[5px] text-[9px] tracking-[.14em] text-white uppercase">
-              Accord Expo · New Delhi · International outlook
-            </span>
-
-            <p className="absolute bottom-2 left-4 z-2 max-w-[320px] border-l-[3px] border-brand pl-4 text-[11px] text-white">
-              Trade exhibitions are not just dates in a calendar. They are
-              structured opportunities to enter the right room, prepared.
-            </p>
-          </div>
+          <figure className="accord-home-media relative m-0 w-full min-w-0 overflow-hidden rounded-[16px] border border-[#071426]/10 bg-white shadow-[0_18px_45px_-24px_rgba(7,20,38,.35)]">
+            <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#f0ede7] phone:aspect-[16/11]">
+              <Image
+                src="/images/real/home-hero.png"
+                alt="International trade exhibition where business visitors discuss industrial products"
+                fill
+                priority
+                unoptimized
+                className="object-cover object-center"
+                style={{ filter: "none", opacity: 1 }}
+              />
+            </div>
+            <figcaption className="border-t border-[#071426]/10 px-4 py-3 sm:px-5">
+              <p className="mb-1 text-[10px] font-bold tracking-[.13em] text-[#b84c0b] uppercase">
+                Accord Expo · New Delhi · International outlook
+              </p>
+              <p className="m-0 text-[13px] leading-relaxed text-ink">
+                Trade exhibitions are not just dates in a calendar. They are
+                structured opportunities to enter the right room, prepared.
+              </p>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -335,22 +340,27 @@ export default function HomePage() {
               <Link
                 key={industry.slug}
                 href={`/industries/${industry.slug}`}
-                className="industry-tile group relative block aspect-video overflow-hidden rounded-[9px] bg-ink text-white"
+                className="accord-home-industry group block overflow-hidden rounded-[12px] border border-[#071426]/10 bg-white text-ink shadow-sm transition-[border-color,box-shadow] duration-300 hover:border-brand hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
               >
-                {/* IMAGE */}
+                {/* Original image: no blur, overlay or zoom */}
+                <div className="relative aspect-video w-full overflow-hidden bg-[#f0ede7]">
+                  <Image
+                    src={industry.image}
+                    alt=""
+                    fill
+                    unoptimized
+                    className="object-cover object-center"
+                    style={{ filter: "none", opacity: 1 }}
+                  />
+                </div>
 
-                <Image
-                  src={industry.image}
-                  alt=""
-                  fill
-                  sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 720px) calc(50vw - 21px), (max-width: 1208px) calc((100vw - 68px) / 3), 380px"
-                  className="object-cover object-center motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.04]"
-                />
-
-                {/* IMAGE GRADIENT AND TITLE */}
-
-                <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/95 via-ink/65 to-transparent px-3 pt-9 pb-3 text-[13px] leading-tight font-extrabold text-white group-hover:underline">
+                <span className="flex items-center justify-between gap-3 px-4 py-3 text-[13px] leading-tight font-extrabold text-ink">
                   {industry.shortTitle}
+                  <ArrowUpRight
+                    size={16}
+                    aria-hidden="true"
+                    className="shrink-0 text-[#b84c0b] motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+                  />
                 </span>
               </Link>
             ))}
@@ -457,6 +467,41 @@ export default function HomePage() {
           </p>
         </div>
       </section>
+
+      {/* Subtle, one-time animations; never animate the image pixels or blur. */}
+      <style>{`
+        @keyframes accord-home-copy-in {
+          from { opacity: 0; transform: translateY(10px); }
+          to { opacity: 1; transform: none; }
+        }
+        @keyframes accord-home-media-in {
+          from { transform: translateY(8px); }
+          to { transform: none; }
+        }
+        @keyframes accord-home-route-in {
+          from { stroke-dashoffset: 1; }
+          to { stroke-dashoffset: 0; }
+        }
+        @keyframes accord-home-arrow-in {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+          .accord-home-copy {
+            animation: accord-home-copy-in 650ms cubic-bezier(.22,1,.36,1) both;
+          }
+          .accord-home-media {
+            animation: accord-home-media-in 700ms cubic-bezier(.22,1,.36,1) both;
+          }
+          .accord-home-route {
+            stroke-dasharray: 1;
+            animation: accord-home-route-in 850ms 220ms ease-out both;
+          }
+          .accord-home-arrow {
+            animation: accord-home-arrow-in 250ms 1000ms ease-out both;
+          }
+        }
+      `}</style>
 
       {/* ================= CALL TO ACTION ================= */}
 
